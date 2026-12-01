@@ -1,6 +1,6 @@
 # Adeshwar-local
 
-Personal knowledge base and documentation for GLG DRE (Data and Reporting Engineering) repositories.
+Personal knowledge base and documentation for GLG Data Engg, Integrations & Ops repositories.
 
 ## Repository Docs
 
